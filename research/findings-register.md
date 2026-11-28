@@ -227,6 +227,49 @@ The corroborating and contradicting IDs for LIT-13 to LIT-23 are the ones the re
 
 ---
 
+## LF-n: Lo-fi test (T18)
+Source: [`../test/lofi-results.md`](../test/lofi-results.md). Tested 25 Nov 2026 on lo-fi v13, all four sessions online. Lekan facilitating, Jishnu taking notes, written up by Jishnu on 27 Nov.
+
+**Four testers (P01 to P04), all STEM: three medicine, one maths.** A fifth, physics, was lined up and returned no result. Many rows below are one tester, and the finding text says which. The severity grade each finding carries in the source table (blocks, slows, error risk, cosmetic, test-only) is not repeated here. Section 7 of the source holds the limitations and wins wherever it and this index differ.
+
+| ID | Finding | Strength | Corroborated by | Contradicted by |
+|---|---|---|---|---|
+| **LF-1** | Answering on the lock screen was preferred by 3 of 4, none chose tap-to-open, and it ran faster in every first attempt. "much less effort" (P04) | Single-source | Q-1, AFF-A, AE2-P2 (the cheapest way in is the one taken) | LF-2 |
+| **LF-2** | One tester feared answering on the lock screen by accident, worst when tired after a placement, and expected tap-to-open to produce fewer such mistakes | Single-source | | LF-1 (the other three preferred the lock screen) |
+| **LF-3** | The deciding question came out laptop 2 of 4, so the phone and laptop split fails the rule set before testing. Reasons ran from "always prefer learning on my laptop" (P03) to "ruins my flow" (P01) to "I prefer the option to switch" (P04) | Single-source | AE-11, AE2-P8, INT-03-c, INT-05-h (students reject the fixed version, not the mechanism). See X-7 | |
+| **LF-4** | The long pauses before handing over to the laptop were the facilitators asking questions, not testers hesitating. One 49 s pause was a tester puzzling over the sample question | Single-source | | |
+| **LF-5** | The three focus levels are not self-explanatory. Two testers switched level three or more times, one never chose and stayed on Off, and one did not know what Firm did until told | Single-source | AFF-C, AE2-P11, AE2-P12 (options offered before their effect has been seen) | |
+| **LF-6** | Firm divides testers. Two found it held them to account: "you have to actually explain to yourself why you want to waste time" (P03, prompted). Two got round it inside the prototype: one would end the block and go back to scrolling, one typed "A scroll" and was let in. One would also write a pretext about messaging someone, then open the app | Contested | INT-04-d, INT-04-g, INT-06-h predicted exactly this circumvention | P03 and P04 in the same test found Firm held them to account, and INT-05-a and INT-06-b asked for the absence of distraction it delivers. See X-8 |
+| **LF-7** | Gentle's question works as a way back in. One would return to work after it ("a bit of a dopamine rush"), one would answer a question and go back to the block, one would answer it and still open Instagram | Single-source | Q-8, AFF-F, AE2-P13 (an unprompted question in a free gap is welcome) | |
+| **LF-8** | The mock phone's home bar was not found without help ("How do I open Instagram?"). A property of the test rig, not of the design | Single-source | | |
+| **LF-9** | "Leave for now" was found unaided by two testers and missed by one, on her first task | Single-source | | |
+| **LF-10** | Moving blocks on the week screen needed explaining to two testers, one wrote "Found calendar hard to use", and one accepted the week unchanged. Two valued the timetable integration once it had been explained | Single-source | Q-10, AFF-F, INT-05-h (a block the student can move is what students ask for). See X-7 | |
+| **LF-11** | "Nudge" in Settings was not understood | Single-source | AE2-P11 (settings phrased in the app's own vocabulary) | |
+| **LF-12** | One tester asked for a focus block to run for a set length of time | Single-source | AE-11, AE2-P8 | INT-03-c (a fixed timer broke another participant's flow mid question set). See X-7 |
+| **LF-13** | Hint and Show me first were used by all four. The reasoning box was used by two, once each, and two asked whether it was required despite its "(optional)" label. One would "rather just stick with the original question" and suggested easy-to-hard ordering instead | Strong | Q-6, AFF-D, AE2-5, AE2-8 (students engage when they produce the answer) | Q-7 (no single preferred teaching mode). See X-1 |
+| **LF-14** | Resuming an unfinished set is wanted. "I personally don't like leaving things undone" (P03); "I like to have completed a set before I start a new set" (P04). Coming back worked for every tester who reached it | Strong | AFF-B, INT-01-i (progress must be recoverable), Q-1 | |
+| **LF-15** | Seeing others study motivates some testers. One turned the leaderboard on ("competition is good"), one compared hours with a housemate on Forest and suggested a "study circle" | Contested | LIT-19 (competition combined with collaboration was the most effective pairing) | AFF-B (no social features by default). The source names INT-02-a as the interview evidence against comparison |
+| **LF-16** | Losing something can motivate. Forest's dead trees "motivate me to… do better" (P04, prompted) | Contested | | INT-01-i and LIT-23, the prospect-theory basis for ruling out streaks. The source proposes no change and notes the tension for the deck |
+| **LF-17** | The design assumes lectures, and a placement is "a bit different to lectures" | Single-source | AFF-F, Q-8 (nudge into a free gap, whatever precedes it) | |
+| **LF-18** | Because the notification follows a lecture, one tester read the app as year-round rather than exam-season. Post-lecture "makes the most sense, because you've just studied… that topic" | Single-source | AFF-I, INT-01-a, INT-04-a (starting fails hardest when nothing is urgent). See C-1 | |
+| **LF-19** | The sample HCI questions confused non-HCI testers ("What does gulf mean in this context?"). A property of the test material; the hi-fi uses the student's own | Single-source | | |
+| **LF-20** | Task 2 has no clear end. 5 of 8 task 2 runs ended with the tester saying "I've finished" instead of reaching an end screen, against 0 of 8 in task 3 | Single-source | | |
+| **LF-21** | Opening the prototype file online failed for three of four testers. One reached it only through Safari from iMessage, one could not download it in WhatsApp, one could not open it on an iPad | Single-source | | |
+
+**LF-3 is the only result a pre-registered rule decided.** The rule was agreed by Jishnu and KAYZ on 24 Nov, before any tester saw the prototype: the split stays only if at least 3 of 5 pick the laptop, 3 of 4 if one drops out. It got 2 of 4, so the split falls and O5 replaces it at T19. The rule is in [`../ideate/qoc-device-split.md`](../ideate/qoc-device-split.md) and the scoring is section 3 of the source. P04 is scored as "depends" because that is what he answered; counting him as laptop would give 3 of 4 and would mean rescoring an answer after seeing the result.
+
+**LF-6 is the first evidence on X-8 that is behaviour rather than forecast.** Every interview answer about the phone lock was a participant predicting what they would do. Two testers worked round Firm inside the prototype. X-8 stays unresolved, and it now contains observed circumvention as well as predicted.
+
+**LF-8, LF-19, LF-20 and LF-21 are findings about the test, not the product.** They change the hi-fi test script at T23 and leave the design alone.
+
+**No row here is Strong on the lo-fi's own numbers.** Four testers, one method, one day, all online, all STEM. Where a row is marked Strong the strength comes from the questionnaire, interviews and autoethnographies agreeing with it, never from the test.
+
+**AFF-I has no row of its own in this register.** LF-18 cites it because the source does, and it is defined in [`affinity.md`](affinity.md). The affinity section above stops at AFF-H: AFF-I, AFF-J, AFF-K, AFF-M and AFF-N were opened in affinity v2 and only AFF-J and AFF-M appear here, as cross-references in the LIT table.
+
+**Two A/B outcomes carry no LF ID.** Section 4 of the source records task 2 (the block asking "where are you?", leaning A at 2 of 4) and task 3 (one question first against connecting AI first, B at 3 of 4). Neither has an ID, so neither can be cited from this register. Task 3 is the one that matters: it cuts against the 10 Nov value-before-onboarding decision, and the source itself flags the demo account and the order effect as reasons not to treat it as settled.
+
+---
+
 ## Convergences
 
 Claims backed by three or more IDs from at least two different methods. These are the safest things the project can say, and they are what the deck should lead on.
