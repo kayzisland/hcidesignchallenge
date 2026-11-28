@@ -3,15 +3,15 @@
 #notetype:Cloze
 #deck:HCI::Viva
 #tags column:3
-The UCD loop: {{c1::Empathise}}, {{c2::Define}}, {{c3::Ideate}}, {{c4::Prototype}}, {{c5::Test}}, with results looping back at {{c6::T19}} and {{c6::T24}}.		hci::viva::process
-Empathise methods: {{c1::questionnaire n = 22}}, {{c2::interviews n = 6}}, {{c3::two autoethnographies}}, {{c4::31 papers}}.		hci::viva::empathise
-Problem areas: {{c1::socialising}}, {{c2::fitness}}, {{c3::neurodivergent workload}}, {{c4::finance}}, {{c5::safety}}.		hci::viva::divergence
-Early concepts: {{c1::LectureFlow}}, {{c2::Student Saviour}}, {{c3::SpokeSafe}}.		hci::viva::divergence
-Personas: {{c1::Tayo}} primary, {{c2::Maya}} secondary, {{c3::Sam}} and {{c3::Dev}} anti-personas.		hci::viva::define
-Core features (23 Nov): {{c1::reminders (the nudge is a question)}}, {{c2::calendar study blocks}}, {{c3::an optional phone block}}, {{c4::the LearnHarness engine}}.		hci::viva::features
-Each deck chain runs: {{c1::screenshot}} → {{c2::what it does}} → {{c3::why we built it}} → {{c4::effect in testing}}.		hci::viva::features
-QOC options: O1 {{c1::all phone}}, O2 {{c2::all laptop}}, O3 {{c3::the split}}, O4 {{c4::two apps}}, O5 {{c5::student chooses}}.		hci::viva::rationale
-Lo-fi changes: {{c1::18}} research-backed, {{c2::11}} heuristic, {{c3::5}} tooling, {{c4::3}} bugs, {{c5::3}} judgement, out of {{c6::40}}.		hci::viva::prototype
-Behaviour change models used: {{c1::Fogg B = MAP}}, {{c2::COM-B}}, {{c3::implementation intentions}}, {{c4::prospect theory}}, {{c5::dual process}}, {{c6::social cognitive theory}}.		hci::viva::theory
-Acceptable data (Q-10): timetable {{c1::21/22}}, slides {{c2::19/22}}, screen time {{c3::14/22}}, location {{c4::3/22}}.		hci::viva::numbers
-Limitations: {{c1::small convenience samples}}, {{c2::fictional personas}}, {{c3::simulated blocking and push}}, {{c4::early-signal results}}.		hci::viva::criticism
+The chain Russell credits most: {{c1::Evidence}} → {{c2::Interpretation}} → {{c3::Design choice}} → {{c4::Consequence}} → {{c5::Further learning}}.		hci::viva::across::marking
+Empathise: questionnaire {{c1::n = 22}}, interviews {{c2::n = 6}}, {{c3::two}} autoethnographies, {{c4::31}} registered papers (LIT-1 to LIT-31).		hci::viva::s1-research::methods
+Acceptable data (Q-10): timetable {{c1::21/22}}, slides {{c2::19/22}}, screen time {{c3::14/22}}, location {{c4::3/22}}.		hci::viva::s1-research::numbers
+Problem statement: students who {{c1::know how to study}} but can't start {{c2::when nothing is due}}, with {{c3::a phone always in reach}}.		hci::viva::s2-define::problem
+Personas: {{c1::Tayo}} primary, {{c2::Maya}} secondary, {{c3::Sam}} and {{c4::Dev}} anti-personas.		hci::viva::s2-define::personas
+QOC options: O1 {{c1::all phone}}, O2 {{c2::all laptop}}, O3 {{c3::the split}}, O4 {{c4::two apps}}, O5 {{c5::phone starts, student chooses}}.		hci::viva::s3-ideate-prototype::qoc
+T18 deciding question: P01 {{c1::phone}}, P02 {{c2::laptop}}, P03 {{c3::laptop}}, P04 {{c4::depends}}; outcome {{c5::O5}}.		hci::viva::s4-evaluate-critique::t18
+T18 A/B: lock screen vs tap {{c1::3-0-1}}; where are you {{c2::2-1-1}}; question first vs AI first {{c3::1-3}}.		hci::viva::s4-evaluate-critique::t18
+Lo-fi changes: {{c1::19}} research-backed, {{c2::11}} heuristic, {{c3::10}} test tooling, {{c4::5}} bug fixes, {{c5::3}} judgement, of {{c6::48}}.		hci::viva::s3-ideate-prototype::lofi
+Look test designs: {{c1::Soft Focus}}, {{c2::Paper}}, {{c3::Blocks}}, {{c4::Timeline}}; {{c5::3}} testers recorded.		hci::viva::s3-ideate-prototype::look
+Decisions ahead of evidence: {{c1::V-46}} keep going here before T18; {{c2::V-45}} sign-in first; {{c3::V-80}} Blocks on 3 testers; {{c4::LearnHarness}} chosen 28 Oct.		hci::viva::s4-evaluate-critique::critique
+Limits of T18: {{c1::4 testers}}, {{c2::all STEM}}, {{c3::online}}, {{c4::help given mid-task}}, {{c5::the lo-fi isn't the product}}.		hci::viva::s4-evaluate-critique::t18
