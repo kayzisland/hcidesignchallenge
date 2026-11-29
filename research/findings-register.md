@@ -87,7 +87,9 @@ Source: [`autoethnography-02-kobi.md`](autoethnography-02-kobi.md). 8 Nov 2026, 
 | **AE2-11** | Nothing observed in the session needed a separate application; the participant judged a general assistant could do the same | autoethnography-02-kobi.md | Single-source | AE2-3 | Q-6 (students use general assistants most and trust them least) |
 
 ## AFF-x: Affinity clusters
-Source: [`affinity.md`](affinity.md). Built from Q12 open answers, questionnaire findings and the AE-01 log.
+Source: [`affinity.md`](affinity.md). Built bottom-up from the notes, never from the design idea. v1 (8 Nov) grouped the Q12 open answers, the questionnaire findings and the AE-01 log. v1.1 added the 27 AE-02 notes and opened AFF-G and AFF-H. **v2 (14 Nov) added 44 of the 50 interview findings and opened AFF-I, AFF-J, AFF-K, AFF-M and AFF-N**, taking the diagram to 94 notes in 13 clusters and three super-groups.
+
+**A new cluster opened only where at least three notes shared something no existing cluster said.** The rows below are in ID order; `affinity.md` lists them in super-group order, which is the order the figure reads in. There is no AFF-L.
 
 | ID | Cluster | Source | Strength | Corroborated by | Contradicted by |
 |---|---|---|---|---|---|
@@ -99,6 +101,17 @@ Source: [`affinity.md`](affinity.md). Built from Q12 open answers, questionnaire
 | **AFF-F** | "Fit my week, nudge me gently": organise by course week, nudge into free gaps, 1 to 2 a day at most | affinity.md | Strong | Q-8, Q-9, Q-10, AE-9, AE-11, AE2-P13 | |
 | **AFF-G** | "Why are you asking me this?": a question that changes something visible earns the next one; a question that only collects spends goodwill | affinity.md (new in v1.1) | Single-source | AE2-P4, AE2-P9, AE2-P11, AE2-9 | AE2-P5 and AE2-P10 are questions that gave something back and were welcomed. Both are kept in the cluster as counter-notes |
 | **AFF-H** | "I can't tell what it's doing": show progress during a wait, say what background work is for, never use a term the session has not introduced | affinity.md (new in v1.1) | Single-source | AE2-2, AE2-4, AE2-7 | |
+| **AFF-I** | "If it's not due, I won't start": urgency does the app's job for it, so the app's moment is the week with no deadline | affinity.md (new in v2) | Single-source | INT-01-a, INT-02-d, INT-04-a; AE-11, Q-1, LF-18. See C-1 | |
+| **AFF-J** | "Going there makes me do it": place is the commitment device students already use, so a digital block should borrow from it with an announced start and a cost to leaving | affinity.md (new in v2) | Strong | INT-01-b, INT-03-d, INT-05-b, INT-06-d; LIT-18 (context triggers the response without a mediating goal) | INT-05-h and AFF-F: a block the student can move weakens the context cue the cluster rests on. LIT-18 names the tension |
+| **AFF-K** | "I don't know where to start from": three participants from three degrees described having no entry point into the material | affinity.md (new in v2) | Single-source | INT-01-e, INT-01-f, INT-02-b, INT-04-e; Q-1, AFF-A, AE-5, LIT-13 (task aversiveness and self-efficacy) | |
+| **AFF-M** | "My phone is right there": the phone is always present and needs no one else, which makes it a distinct mechanism from the social derailments in AFF-B | affinity.md (new in v2) | Strong | INT-03-b, INT-04-b, INT-04-d, INT-05-d, INT-06-b; LIT-6, LIT-7, LIT-9. **Settles X-6** | INT-01-b is the counter-note and a design constraint: he leaves notifications uncleared as his cue to study, so a lock would hide it. Q-11 found none of 8 named the phone, which X-6 attributes to never asking |
+| **AFF-N** | "It depends what I'm studying": the shown-against-asked split runs inside each student, by subject, interest or whether there is a set goal, so the mode is a per-session choice and never a profile setting | affinity.md (new in v2) | Strong | INT-03-g, INT-04-h, INT-05-f, INT-06-i; AE2-P12, LF-13. **Closes X-1** | Q-7 is reinterpreted rather than corroborated: it measured a split between students, and this cluster relocates that split inside them |
+
+**One candidate cluster was rejected, and the rejection is method evidence.** A "don't punish me for falling behind" group had two notes, INT-01-i and INT-02-c, and the three-note rule needs three. INT-01-i moved into AFF-E and INT-02-c is off the diagram. Both stay live in this register.
+
+**Six interview findings are deliberately unclustered:** INT-02-a, INT-02-c, INT-02-f, INT-02-h, INT-04-g and INT-06-h. The first four are one participant's own context and match nothing else in the set. INT-04-g and INT-06-h are reactions to the lock the group proposed, and they are the whole of X-8. Evaluations of our own design are not observations of how students study, so the diagram leaves them out and the figure alone understates the project's strongest counter-argument.
+
+**AFF-I, AFF-J, AFF-K, AFF-M and AFF-N contain no autoethnography notes at all.** The single-autoethnographer share of the diagram fell from 36 of 47 notes in v1.1 to 36 of 94 in v2. The grouping is still one person's work, which `affinity.md` lists as an open limitation.
 
 ## INT-n-x: Interviews
 Six semi-structured interviews, 6 to 12 Nov 2026 (T07). INT-01 and INT-02 by Jishnu, INT-03 to INT-06 by KAYZ. Sources: [`interviews/INT-01.md`](interviews/INT-01.md) to [`interviews/INT-06.md`](interviews/INT-06.md), counted across all six in [`interviews/synthesis.md`](interviews/synthesis.md).
